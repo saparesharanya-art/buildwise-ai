@@ -1,0 +1,111 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Apex Commercial Center",
+      "client_name": "Apex Development Corp",
+      "budget": 1250000,
+      "start_date": "2026-01-15",
+      "end_date": "2026-12-20",
+      "status": "In Progress",
+      "completion": 45
+    },
+    {
+      "id": "2",
+      "name": "Greenwood Residential Villa",
+      "client_name": "John Miller",
+      "budget": 450000,
+      "start_date": "2026-03-01",
+      "end_date": "2026-09-15",
+      "status": "In Progress",
+      "completion": 70
+    },
+    {
+      "id": "3",
+      "name": "Bridgeport Logistics Hub",
+      "client_name": "Bridgeport Port Authority",
+      "budget": 3800000,
+      "start_date": "2025-06-10",
+      "end_date": "2026-05-30",
+      "status": "Completed",
+      "completion": 100
+    },
+    {
+      "id": "4",
+      "name": "Oakwood Heights Apartments",
+      "client_name": "Oakwood Living Partners",
+      "budget": 2100000,
+      "start_date": "2026-05-01",
+      "end_date": "2027-08-30",
+      "status": "Planning",
+      "completion": 10
+    }
+  ],
+  "workers": [
+    {
+      "id": "1",
+      "name": "Carlos Rodriguez",
+      "phone": "+1 (555) 019-2834",
+      "daily_wage": 180,
+      "role": "Site Supervisor"
+    },
+    {
+      "id": "2",
+      "name": "Sarah Jenkins",
+      "phone": "+1 (555) 014-9283",
+      "daily_wage": 220,
+      "role": "Structural Engineer"
+    },
+    {
+      "id": "3",
+      "name": "Marcus Vance",
+      "phone": "+1 (555) 012-3984",
+      "daily_wage": 150,
+      "role": "Master Mason"
+    },
+    {
+      "id": "4",
+      "name": "David Kim",
+      "phone": "+1 (555) 018-4756",
+      "daily_wage": 120,
+      "role": "General Laborer"
+    },
+    {
+      "id": "5",
+      "name": "Elena Rostova",
+      "phone": "+1 (555) 017-3829",
+      "daily_wage": 190,
+      "role": "Safety Officer"
+    }
+  ],
+  "progress_logs": [
+    {
+      "id": "1",
+      "project_id": "1",
+      "note": "Foundation concrete pouring completed successfully. Checked structural reinforcement and verified strength parameters.",
+      "image_url": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-05-20"
+    },
+    {
+      "id": "2",
+      "project_id": "1",
+      "note": "Steel framing installation started on the ground floor. Safety briefing conducted for all high-elevation workers.",
+      "image_url": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-06-01"
+    },
+    {
+      "id": "3",
+      "project_id": "1",
+      "note": "First level slab curing in progress. Exterior bricklaying commenced.",
+      "image_url": "https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-06-07"
+    },
+    {
+      "id": "4",
+      "project_id": "2",
+      "note": "Roof framing complete. Commencing internal plumbing and electrical wiring installations.",
+      "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-06-05"
+    }
+  ]
+}
